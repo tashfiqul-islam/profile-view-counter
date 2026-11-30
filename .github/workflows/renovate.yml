@@ -38,4 +38,4 @@ jobs:
 
       # The pin covers the Renovate CLI only (no lockfile for its dependencies); Renovate bumps it.
       - name: Validate config (strict)
-        run: bunx --package renovate@44.251.0 renovate-config-validator --strict
+        run: bunx --package renovate@44.264.1 renovate-config-validator --strict
